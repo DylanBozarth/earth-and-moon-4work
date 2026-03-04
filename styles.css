@@ -43,3 +43,38 @@ body {
   font-size: clamp(0.8rem, 1.8vw, 1rem);
   opacity: 0.75;
 }
+
+.label-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.pin-bubble {
+  pointer-events: auto;
+  display: inline-block;
+  max-width: 160px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(180, 203, 255, 0.75);
+  background: rgba(6, 12, 28, 0.82);
+  color: #e5eeff;
+  font-size: 11px;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 0 10px rgba(90, 138, 255, 0.45);
+}
+
+.pin-bubble:hover {
+  background: rgba(20, 33, 67, 0.95);
+  border-color: rgba(213, 224, 255, 0.95);
+}
+
+.moon-bubble {
+  max-width: 220px;
+  white-space: normal;
+  text-align: left;
+}
