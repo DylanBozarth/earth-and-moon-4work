@@ -82,7 +82,7 @@ const earthRadius = 1.5;
 const pinsGroup = new THREE.Group();
 earth.add(pinsGroup);
 const pinParts = [];
-const lockerIconTexture = textureLoader.load('./assets/Locker.png');
+const lockerIconTexture = textureLoader.load('./assets/locker.png');
 lockerIconTexture.colorSpace = THREE.SRGBColorSpace;
 lockerIconTexture.minFilter = THREE.LinearMipmapLinearFilter;
 lockerIconTexture.magFilter = THREE.LinearFilter;
